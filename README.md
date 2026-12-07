@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Krishna41357/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Bipartite Graph
@@ -48,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Krishna41357/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
@@ -87,4 +89,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
+## Sorting
+|  |
+| ------- |
+| [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
 <!---LeetCode Topics End-->
