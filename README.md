@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0684-redundant-connection](https://github.com/Krishna41357/DSA/tree/master/0684-redundant-connection) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Krishna41357/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Krishna41357/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Hash Table
 |  |
@@ -37,15 +38,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Krishna41357/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Shortest Path
 |  |
 | ------- |
+| [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Krishna41357/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Array
 |  |
 | ------- |
 | [1352-product-of-the-last-k-numbers](https://github.com/Krishna41357/DSA/tree/master/1352-product-of-the-last-k-numbers) |
+| [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -79,4 +83,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
+## Dijkstra's Algorithm
+|  |
+| ------- |
+| [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
 <!---LeetCode Topics End-->
