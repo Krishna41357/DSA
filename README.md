@@ -27,6 +27,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
 | [0947-most-stones-removed-with-same-row-or-column](https://github.com/Krishna41357/DSA/tree/master/0947-most-stones-removed-with-same-row-or-column) |
+| [2301-match-substring-after-replacement](https://github.com/Krishna41357/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Bipartite Graph
 |  |
@@ -35,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [2301-match-substring-after-replacement](https://github.com/Krishna41357/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3970-shortest-path-with-at-most-k-consecutive-identical-characters](https://github.com/Krishna41357/DSA/tree/master/3970-shortest-path-with-at-most-k-consecutive-identical-characters) |
 ## Heap (Priority Queue)
 |  |
@@ -52,6 +54,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
 | [1352-product-of-the-last-k-numbers](https://github.com/Krishna41357/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1514-path-with-maximum-probability](https://github.com/Krishna41357/DSA/tree/master/1514-path-with-maximum-probability) |
+| [2301-match-substring-after-replacement](https://github.com/Krishna41357/DSA/tree/master/2301-match-substring-after-replacement) |
 | [3934-smallest-unique-subarray](https://github.com/Krishna41357/DSA/tree/master/3934-smallest-unique-subarray) |
 ## Math
 |  |
@@ -93,4 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0217-contains-duplicate](https://github.com/Krishna41357/DSA/tree/master/0217-contains-duplicate) |
+## String Matching
+|  |
+| ------- |
+| [2301-match-substring-after-replacement](https://github.com/Krishna41357/DSA/tree/master/2301-match-substring-after-replacement) |
 <!---LeetCode Topics End-->
